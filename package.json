@@ -50,7 +50,7 @@
     "@types/react-dom": "19.3.0",
     "@typescript-eslint/eslint-plugin": "8.76.0",
     "@typescript-eslint/parser": "8.76.0",
-    "@babel/eslint-parser": "7.29.17",
+    "@babel/eslint-parser": "7.29.20",
     "cross-env": "10.1.0",
     "cypress": "15.21.2",
     "eslint": "8.57.1",
